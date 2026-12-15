@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">beec6fc5f073031001ffe61a9d6c4898</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 23:56:23</sys_created_on>
+        <sys_id>cc3744e3c341179078d35fd1b401317b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="GT Access Gov" source="x_1106311_gt_acc_0">32464863c341179078d35fd1b4013184</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 23:56:23</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

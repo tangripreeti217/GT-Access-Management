@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="business_application" label="Business Application" language="en" table="x_1106311_gt_acc_0_app_access_request">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>business_application</element>
+            <help/>
+            <hint/>
+            <label>Business Application</label>
+            <language>en</language>
+            <name>x_1106311_gt_acc_0_app_access_request</name>
+            <plural>Business Applications</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-14 23:58:19</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Business Application</sys_name>
+            <sys_package display_value="GT Access Gov" source="x_1106311_gt_acc_0">32464863c341179078d35fd1b4013184</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GT Access Gov">32464863c341179078d35fd1b4013184</sys_scope>
+            <sys_update_name>sys_documentation_x_1106311_gt_acc_0_app_access_request_business_application_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-14 23:58:19</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="06174423c341179078d35fd1b401314c" extends="task" label="App Access Request" max_length="40" name="x_1106311_gt_acc_0_app_access_request" type="collection">
+        <element label="Estimated License Cost" max_length="20" name="estimated_license_cost" type="currency"/>
+        <element label="Business Application" max_length="32" name="business_application" reference="cmdb_ci_business_app" type="reference"/>
+    </element>
+</database>
